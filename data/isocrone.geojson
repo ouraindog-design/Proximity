@@ -1,0 +1,10 @@
+
+{
+  "type": "FeatureCollection",
+  "features": [
+    { "type": "Feature", "properties": {"tempo": "10min"}, "geometry": {
+      "type": "Polygon",
+      "coordinates": [[[9.157,45.432],[9.159,45.432],[9.159,45.434],[9.157,45.434],[9.157,45.432]]]
+    }}
+  ]
+}

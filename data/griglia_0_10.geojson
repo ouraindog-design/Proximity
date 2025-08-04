@@ -1,0 +1,10 @@
+
+{
+  "type": "FeatureCollection",
+  "features": [
+    { "type": "Feature", "properties": {"bambini": 38}, "geometry": {
+      "type": "Polygon",
+      "coordinates": [[[9.1565,45.4325],[9.1585,45.4325],[9.1585,45.4345],[9.1565,45.4345],[9.1565,45.4325]]]
+    }}
+  ]
+}
